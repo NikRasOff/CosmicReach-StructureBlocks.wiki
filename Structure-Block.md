@@ -18,3 +18,5 @@ with the desired structure using the apply button and input the desired structur
 ### Load structure tab
 To load a structure, first input the structure id, then press apply. This will show the outline of the structure.
 Align the outline with wherever you want the place the structure and then press Load Structure.
+
+- Process jigsaw. When this is turned on, all [Jigsaw Blocks](https://github.com/NikRasOff/CosmicReach-StructureBlocks/wiki/Jigsaw-Block) in the structure will be processed
