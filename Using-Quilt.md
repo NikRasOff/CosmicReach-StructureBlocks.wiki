@@ -1,4 +1,4 @@
-Structures and structure groups can be included in quilt mods.
+[Structures](https://github.com/NikRasOff/CosmicReach-StructureBlocks/wiki/Structure) and [structure groups](https://github.com/NikRasOff/CosmicReach-StructureBlocks/wiki/Structure-Groups) can be included in quilt mods.
 
 # Structures
 1. Place structures in resources/assets/(your mod)/structures
