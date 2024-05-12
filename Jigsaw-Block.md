@@ -1,4 +1,4 @@
-Jigsaw Blocks allow the creation of procedurally generated structures, using structure groups.
+Jigsaw Blocks allow the creation of procedurally generated structures, using [structure groups](https://github.com/NikRasOff/CosmicReach-StructureBlocks/wiki/Structure-Groups).
 
 # How to use:
 ## Setting up
