@@ -5,7 +5,7 @@ Structure groups are saved using the format: (mod):(structure group)
 
 Structure groups are saved at (save folder)/mods/assets/structure_groups/(mod)/(structure group).json
 
-Structure groups can also be included in quilt mods.
+Structure groups can also [be included in quilt mods](https://github.com/NikRasOff/CosmicReach-StructureBlocks/wiki/Using-Quilt).
 
 # Editing structure groups
 Structure groups can be edited from the structure group menu, available in the options menu in the bottom right corner
