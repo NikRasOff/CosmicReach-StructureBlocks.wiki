@@ -5,4 +5,4 @@ Structures are saved in the format: (mod):(structure)
 
 Structures are saved at and loaded from (save folder)/mods/assets/(mod)/(structure).zip (Same location as data mods)
 
-Structures can also be included in quilt mods
+Structures can also [be included in quilt mods](https://github.com/NikRasOff/CosmicReach-StructureBlocks/wiki/Using-Quilt).
