@@ -1,4 +1,4 @@
-Structure groups are a way of grouping structures together for the Jigsaw Block.
+Structure groups are a way of grouping structures together for the [Jigsaw Block](https://github.com/NikRasOff/CosmicReach-StructureBlocks/wiki/Jigsaw-Block).
 
 # Save location and format
 Structure groups are saved using the format: (mod):(structure group)
