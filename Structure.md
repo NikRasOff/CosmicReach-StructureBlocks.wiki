@@ -1,5 +1,5 @@
 The main feature of this mod - structures allow to save and load a region of blocks.
-They are operated using Structure Blocks
+They are operated using [Structure Blocks](https://github.com/NikRasOff/CosmicReach-StructureBlocks/wiki/Structure-Blocks)
 
 Structures are saved in the format: (mod):(structure)
 
