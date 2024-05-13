@@ -1,0 +1,1 @@
+When saving a structure, this block will automatically be replaced with normal air. This is useful when the "Convert air to void" setting in the structure block is on, but you still want to have air in your structure.
